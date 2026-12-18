@@ -1,0 +1,16 @@
+{
+  "reviewed": "2026-12-18",
+  "sources": [
+    {"id": "S01", "title": "Claude Conjectures", "url": "https://www.anthropic.com/conjectures", "type": "comunicacion"},
+    {"id": "S02", "title": "Investigating vault particles with Claude", "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude", "type": "informe"},
+    {"id": "S03", "title": "How scientists use Claude", "url": "https://www.anthropic.com/research/how-researchers-use-claude", "type": "estudio"},
+    {"id": "S04", "title": "A new dwarf planet, hidden in public data", "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data", "type": "relato"}
+  ],
+  "claims": [
+    {"id": "C01", "source": "S01", "status": "comunicado", "summary": "Anthropic distingue conjeturas de resultados confirmados y comunica apoyo preliminar para cuatro candidatos."},
+    {"id": "C02", "source": "S01", "status": "conjetura", "summary": "Una familia de receptores podría contribuir al olfato de los tiburones."},
+    {"id": "C03", "source": "S02", "status": "resultado_reportado", "summary": "Se comunica una estructura de tipo vault y se reconoce que su función natural sigue abierta."},
+    {"id": "C04", "source": "S03", "status": "resultado_reportado", "summary": "El estudio analiza sesiones y respuestas de una encuesta sobre el uso de Claude."},
+    {"id": "C05", "source": "S04", "status": "candidato", "summary": "Dos equipos comunicaron la identificación del mismo candidato a planeta enano."}
+  ]
+}
