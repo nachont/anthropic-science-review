@@ -8,7 +8,7 @@ Los identificadores aparecen entre corchetes en los artículos. La clasificació
 | C02 | Conjetura | Una familia de receptores podría participar en el olfato de los tiburones. | [Claude Conjectures](https://www.anthropic.com/conjectures) |
 | C03 | Resultado reportado | Se comunica una estructura de tipo vault. Su función natural sigue abierta. | [Investigating vault particles](https://www.anthropic.com/research/investigating-vault-particles-with-claude) |
 | C04 | Resultado reportado | Un estudio describe patrones de uso de Claude en investigación. | [How scientists use Claude](https://www.anthropic.com/research/how-researchers-use-claude) |
-| C05 | Candidato | Dos equipos comunicaron un candidato a planeta enano. | [A new dwarf planet](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) |
+| C05 | Candidato | Un equipo del MIT y Nolan Koblischke, de la Universidad de Toronto, identificaron en paralelo el mismo candidato a planeta enano. | [A new dwarf planet](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) |
 
 ## Limitaciones
 

@@ -11,6 +11,6 @@
     {"id": "C02", "source": "S01", "status": "conjetura", "summary": "Una familia de receptores podría contribuir al olfato de los tiburones."},
     {"id": "C03", "source": "S02", "status": "resultado_reportado", "summary": "Se comunica una estructura de tipo vault y se reconoce que su función natural sigue abierta."},
     {"id": "C04", "source": "S03", "status": "resultado_reportado", "summary": "El estudio analiza sesiones y respuestas de una encuesta sobre el uso de Claude."},
-    {"id": "C05", "source": "S04", "status": "candidato", "summary": "Dos equipos comunicaron la identificación del mismo candidato a planeta enano."}
+    {"id": "C05", "source": "S04", "status": "candidato", "summary": "Un equipo del MIT y Nolan Koblischke, de la Universidad de Toronto, identificaron en paralelo el mismo candidato a planeta enano."}
   ]
 }
