@@ -2,7 +2,7 @@
 
 **Fecha de revisión:** 18 de diciembre de 2026
 
-Dos publicaciones recientes permiten examinar usos diferentes de la IA en ciencia. Un estudio de Anthropic analiza sesiones de investigación y una encuesta para describir patrones de uso de Claude [C04]. Un relato astronómico describe un candidato a planeta enano identificado en archivos públicos, también localizado por otro equipo [C05].
+Dos publicaciones recientes permiten examinar usos diferentes de la IA en ciencia. Un estudio de Anthropic analiza sesiones de investigación y una encuesta para describir patrones de uso de Claude [C04]. En astronomía, dos búsquedas en archivos públicos de telescopios coincidieron en un candidato a planeta enano [C05].
 
 ## Uso y eficacia
 
@@ -10,7 +10,7 @@ El estudio comunica alrededor de 207.000 sesiones y una encuesta de 528 científ
 
 ## Candidatos y confirmación
 
-El caso astronómico ilustra el valor de volver a examinar archivos públicos. La publicación presenta el objeto como candidato y relata el contacto entre equipos [C05]. El hallazgo compartido no implica que toda búsqueda asistida produzca resultados fiables ni que el objeto tenga una clasificación definitiva.
+El caso astronómico ilustra el valor de volver a examinar archivos públicos. Un equipo del MIT y Nolan Koblischke, de la Universidad de Toronto, identificaron en paralelo el mismo candidato a planeta enano [C05]. El hallazgo compartido no implica que toda búsqueda asistida produzca resultados fiables ni que el objeto tenga una clasificación definitiva.
 
 ## Criterios para evaluar futuros informes
 
