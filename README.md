@@ -1,12 +1,19 @@
 # Ciencia con Claude — registro crítico
 
-Guía independiente en español sobre resultados y conjeturas científicas comunicados por Anthropic. Corte documental del 18 de diciembre de 2026.
+Guía independiente en español sobre resultados y conjeturas científicas comunicados por Anthropic. Última actualización del 19 de diciembre de 2026.
 
 ## Lecturas
 
 1. [Cómo interpretar las conjeturas biológicas](articulos/conjeturas.md)
 2. [Partículas vault y límites de la evidencia](articulos/vault.md)
 3. [IA como instrumento de descubrimiento](articulos/ia-ciencia.md)
+
+## Cuadernos de cálculo
+
+4. [¿Quién usa Claude para investigar? El problema de contar sesiones](sesiones.md)
+5. [¿Por qué el mismo brillo admite diámetros de 700 y 900 km?](diametro.md)
+
+Los cuadernos desarrollan las entradas C04 y C05 del registro. Para comprobar las tablas y los ejemplos con Node.js 18 o posterior, ejecutá `node --test cuadernos.test.mjs`. Los cálculos usan los datos agregados publicados y supuestos explícitos.
 
 ## Registro y verificación
 
